@@ -7,3 +7,5 @@ archive
 main/meshtastic/*
 tools
 protobufs
+map/osm/
+.venv/
